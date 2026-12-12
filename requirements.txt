@@ -1,0 +1,6 @@
+# Python 3.12 on Linux x86_64 with an NVIDIA driver supporting CUDA 12.
+numpy==2.4.6
+scikit-learn==1.9.1
+cupy-cuda12x==14.2.0
+cuvs-cu12==26.10.0
+rmm-cu12==26.10.0
